@@ -4,33 +4,268 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#00BCD4"
-    android:padding="16dp">
+    android:background="#FFF9F5"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
 
+    <!-- หน้าจอแสดงผล (สีขาวอมชมพูอ่อนๆ) -->
     <TextView
+        android:id="@+id/txtDisplay"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="16dp"
+        android:layout_height="100dp"
+        android:padding="20dp"
         android:text="0"
-        android:textSize="36dp"
-        android:textColor="@color/white"
-        android:gravity="end"
-        android:background="#6D6767"
-        android:layout_marginTop="12dp"/>
+        android:textSize="36sp"
+        android:textColor="#4A4A4A"
+        android:gravity="end|center_vertical"
+        android:background="#FFEBEB"
+        android:layout_marginBottom="12dp"/>
 
+    <!-- พื้นที่ปุ่ม -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:orientation="vertical"
-        android:padding="8dp">
+        android:orientation="vertical">
 
+        <!-- แถวที่ 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnClear"
+                android:text="AC"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#FAD2E1"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btndel"
+                android:text="DEL"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#FAD2E1"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btnmod"
+                android:text="%"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#FAD2E1"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btndiv"
+                android:text="÷"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#BEE1E6"
+                android:textColor="#4A4A4A"/>
+        </LinearLayout>
+
+        <!-- แถวที่ 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn7"
+                android:text="7"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn8"
+                android:text="8"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn9"
+                android:text="9"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btnmul"
+                android:text="×"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#BEE1E6"
+                android:textColor="#4A4A4A"/>
+        </LinearLayout>
+
+        <!-- แถวที่ 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn4"
+                android:text="4"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn5"
+                android:text="5"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn6"
+                android:text="6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btnsub"
+                android:text="-"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#BEE1E6"
+                android:textColor="#4A4A4A"/>
+        </LinearLayout>
+
+        <!-- แถวที่ 4 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn1"
+                android:text="1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn2"
+                android:text="2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn3"
+                android:text="3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btnadd"
+                android:text="+"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#BEE1E6"
+                android:textColor="#4A4A4A"/>
+        </LinearLayout>
+
+        <!-- แถวที่ 5 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSign"
+                android:text="+/-"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#FAD2E1"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btn0"
+                android:text="0"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btndot"
+                android:text="."
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#E2ECE9"
+                android:textColor="#4A4A4A"/>
+
+            <Button
+                android:id="@+id/btnequal"
+                android:text="="
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_margin="3dp"
+                android:backgroundTint="#FDE4CF"
+                android:textColor="#4A4A4A"/>
+        </LinearLayout>
     </LinearLayout>
-
-
-
-
-
 </LinearLayout>
-
-
